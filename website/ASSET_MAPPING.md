@@ -16,7 +16,7 @@ The source assets remain unchanged.
 | --- | --- | --- |
 | `public/images/lessons/kids-piano-student-2024.jpg` | `pen-assets/lessons/kids-piano-student-2024.jpg` | Kids Piano Lessons hero and teaching block |
 | `public/images/lessons/adult-piano-teacher.png` | `pen-assets/lessons/adult-piano-teacher.png` | Adult Piano Lessons teaching block |
-| `public/images/lessons/adult-piano-lesson-ai.jpeg` | `photo-candidates/adult/adult-piano-lesson.jpeg` | Adult Piano Lessons hero; AI-generated scene, labeled `AI 情境示意` |
+| `public/images/lessons/adult-piano-lesson.webp` | `photo-candidates/adult/IMG_1177.jpeg` | Adult Piano Lessons hero and homepage adult lesson card (Chinese and English); real lesson photo, cropped vertically and exported as 1200 × 1644 WebP |
 | `public/images/lessons/exams-hero-teacher.png` | `pen-assets/lessons/exams-hero-teacher.png` | Previous Exams & Competitions hero; retained in assets but no longer referenced |
 | `public/images/lessons/exams-competition-ai-scene.png` | `photo-candidates/exams-competitions/piano-achievement.png` | Exams & Competitions hero; AI-generated activity scene, labeled `AI 情境示意`; does not represent a real award recipient or organizer endorsement |
 | `public/images/gallery/music-activity-teacher-stage-talk.jpg` | `source-materials/gallery/recital/S__33955862_0.jpg` | Exams Teacher Experience block; neutral music-activity context, not presented as a judging-session photograph |

@@ -167,6 +167,7 @@ export default function HomePage() {
           <div className="four-grid lesson-grid">
             {lessonCards.map((lesson, index) => (
               <Link className={`lesson-card tone-${index + 1}`} href={lesson.href} key={lesson.href}>
+                {lesson.href === routes.adult && <Image className="lesson-card-adult-photo" src="/images/lessons/adult-piano-lesson.webp" alt="成人學生在鋼琴前彈奏，徐老師在一旁指導" width={1200} height={1644} sizes="144px" />}
                 <span className="eyebrow">{lesson.label}</span><h3>{lesson.title}</h3><p>{lesson.body}</p><strong>{lesson.note}</strong><span>查看課程 ↗</span>
               </Link>
             ))}
